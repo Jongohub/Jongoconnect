@@ -1,0 +1,141 @@
+{
+    "title": "CodeIgniter\\Security\\Exceptions\\SecurityException",
+    "type": "CodeIgniter\\Security\\Exceptions\\SecurityException",
+    "code": 403,
+    "message": "The action you requested is not allowed.",
+    "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\Security\\Security.php",
+    "line": 262,
+    "trace": [
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\Security\\Security.php",
+            "line": 262,
+            "function": "forDisallowedAction",
+            "class": "CodeIgniter\\Security\\Exceptions\\SecurityException",
+            "type": "::",
+            "args": []
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\Filters\\CSRF.php",
+            "line": 52,
+            "function": "verify",
+            "class": "CodeIgniter\\Security\\Security",
+            "type": "->",
+            "args": [
+                {}
+            ]
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\Filters\\Filters.php",
+            "line": 203,
+            "function": "before",
+            "class": "CodeIgniter\\Filters\\CSRF",
+            "type": "->",
+            "args": [
+                {},
+                null
+            ]
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\Filters\\Filters.php",
+            "line": 184,
+            "function": "runBefore",
+            "class": "CodeIgniter\\Filters\\Filters",
+            "type": "->",
+            "args": [
+                [
+                    "CodeIgniter\\Filters\\CSRF"
+                ]
+            ]
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php",
+            "line": 481,
+            "function": "run",
+            "class": "CodeIgniter\\Filters\\Filters",
+            "type": "->",
+            "args": [
+                "login",
+                "before"
+            ]
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php",
+            "line": 355,
+            "function": "handleRequest",
+            "class": "CodeIgniter\\CodeIgniter",
+            "type": "->",
+            "args": [
+                null,
+                {
+                    "handler": "file",
+                    "backupHandler": "dummy",
+                    "storePath": "C:\\xampp\\htdocs\\jongohub\\writable\\cache/",
+                    "prefix": "",
+                    "ttl": 60,
+                    "reservedCharacters": "{}()/\\@:",
+                    "file": {
+                        "storePath": "C:\\xampp\\htdocs\\jongohub\\writable\\cache/",
+                        "mode": 416
+                    },
+                    "memcached": {
+                        "host": "127.0.0.1",
+                        "port": 11211,
+                        "weight": 1,
+                        "raw": false
+                    },
+                    "redis": {
+                        "host": "127.0.0.1",
+                        "password": null,
+                        "port": 6379,
+                        "timeout": 0,
+                        "database": 0
+                    },
+                    "validHandlers": {
+                        "dummy": "CodeIgniter\\Cache\\Handlers\\DummyHandler",
+                        "file": "CodeIgniter\\Cache\\Handlers\\FileHandler",
+                        "memcached": "CodeIgniter\\Cache\\Handlers\\MemcachedHandler",
+                        "predis": "CodeIgniter\\Cache\\Handlers\\PredisHandler",
+                        "redis": "CodeIgniter\\Cache\\Handlers\\RedisHandler",
+                        "wincache": "CodeIgniter\\Cache\\Handlers\\WincacheHandler"
+                    },
+                    "cacheQueryString": false
+                },
+                false
+            ]
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\Boot.php",
+            "line": 325,
+            "function": "run",
+            "class": "CodeIgniter\\CodeIgniter",
+            "type": "->",
+            "args": []
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\vendor\\codeigniter4\\framework\\system\\Boot.php",
+            "line": 67,
+            "function": "runCodeIgniter",
+            "class": "CodeIgniter\\Boot",
+            "type": "::",
+            "args": [
+                {}
+            ]
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\jongohub\\public\\index.php",
+            "line": 26,
+            "function": "bootWeb",
+            "class": "CodeIgniter\\Boot",
+            "type": "::",
+            "args": [
+                {
+                    "appDirectory": "C:\\xampp\\htdocs\\jongohub\\app\\Config/../",
+                    "systemDirectory": "C:\\xampp\\htdocs\\jongohub\\app\\Config/../../vendor/codeigniter4/framework/system",
+                    "writableDirectory": "C:\\xampp\\htdocs\\jongohub\\app\\Config/../../writable",
+                    "testsDirectory": "C:\\xampp\\htdocs\\jongohub\\app\\Config/../../tests",
+                    "viewDirectory": "C:\\xampp\\htdocs\\jongohub\\app\\Config/../Views"
+                }
+            ]
+        }
+    ]
+}

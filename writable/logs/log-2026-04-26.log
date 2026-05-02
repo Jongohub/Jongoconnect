@@ -1,0 +1,121 @@
+CRITICAL - 2026-04-26 07:05:00 --> Error: Class "App\Models\ContactModel" not found
+[Method: GET, Route: user/dashboard]
+in APPPATH\Controllers\User\Dashboard.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Dashboard->index()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Dashboard))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:22:35 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(46): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:23:02 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(46): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:25:42 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(46): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:25:50 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(46): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:28:06 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(46): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:32:18 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(46): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:36:02 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(49): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 15:36:14 --> ErrorException: Undefined array key "position"
+[Method: GET, Route: user/contacts]
+in APPPATH\Views\user\contacts\index.php on line 118.
+ 1 APPPATH\Views\user\contacts\index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "position"', 'C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php', 118)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\jongohub\\app\\Views\\user\\contacts\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('user/contacts/index', [], true)
+ 5 APPPATH\Controllers\User\Contacts.php(49): view('user/contacts/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Contacts->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Contacts))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,36 @@
+CRITICAL - 2026-05-02 12:20:08 --> CodeIgniter\Security\Exceptions\SecurityException: The action you requested is not allowed.
+[Method: POST, Route: login]
+in ROOTPATH\vendor\codeigniter4\framework\system\Security\Security.php on line 262.
+ 1 ROOTPATH\vendor\codeigniter4\framework\system\Security\Security.php(262): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 ROOTPATH\vendor\codeigniter4\framework\system\Filters\CSRF.php(52): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 ROOTPATH\vendor\codeigniter4\framework\system\Filters\Filters.php(203): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 ROOTPATH\vendor\codeigniter4\framework\system\Filters\Filters.php(184): CodeIgniter\Filters\Filters->runBefore([...])
+ 5 ROOTPATH\vendor\codeigniter4\framework\system\CodeIgniter.php(481): CodeIgniter\Filters\Filters->run('login', 'before')
+ 6 ROOTPATH\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-02 12:20:50 --> CodeIgniter\Security\Exceptions\SecurityException: The action you requested is not allowed.
+[Method: POST, Route: login]
+in ROOTPATH\vendor\codeigniter4\framework\system\Security\Security.php on line 262.
+ 1 ROOTPATH\vendor\codeigniter4\framework\system\Security\Security.php(262): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 ROOTPATH\vendor\codeigniter4\framework\system\Filters\CSRF.php(52): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 ROOTPATH\vendor\codeigniter4\framework\system\Filters\Filters.php(203): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 ROOTPATH\vendor\codeigniter4\framework\system\Filters\Filters.php(184): CodeIgniter\Filters\Filters->runBefore([...])
+ 5 ROOTPATH\vendor\codeigniter4\framework\system\CodeIgniter.php(481): CodeIgniter\Filters\Filters->run('login', 'before')
+ 6 ROOTPATH\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-02 12:21:22 --> CodeIgniter\Security\Exceptions\SecurityException: The action you requested is not allowed.
+[Method: POST, Route: login]
+in ROOTPATH\vendor\codeigniter4\framework\system\Security\Security.php on line 262.
+ 1 ROOTPATH\vendor\codeigniter4\framework\system\Security\Security.php(262): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 ROOTPATH\vendor\codeigniter4\framework\system\Filters\CSRF.php(52): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 ROOTPATH\vendor\codeigniter4\framework\system\Filters\Filters.php(203): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 ROOTPATH\vendor\codeigniter4\framework\system\Filters\Filters.php(184): CodeIgniter\Filters\Filters->runBefore([...])
+ 5 ROOTPATH\vendor\codeigniter4\framework\system\CodeIgniter.php(481): CodeIgniter\Filters\Filters->run('login', 'before')
+ 6 ROOTPATH\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(26): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

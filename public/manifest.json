@@ -1,0 +1,27 @@
+{
+    "name": "JongoHub",
+    "short_name": "JongoHub",
+    "description": "The smarter way to manage your team's contacts, communications & collaboration.",
+    "start_url": "/jongohub/public/login",
+    "scope": "/jongohub/public/",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#0A2540",
+    "theme_color": "#0A2540",
+    "icons": [
+        {
+            "src": "/jongohub/public/assets/img/logo.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/jongohub/public/assets/img/logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["business", "productivity"],
+    "lang": "en"
+}
